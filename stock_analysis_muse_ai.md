@@ -43,7 +43,10 @@ than a complete-looking table.
    and currency handling are weaker there.
 3. **Yahoo Finance** — backup and cross-check when StockAnalysis data is
    missing or disagrees with a filing.
-4. **Reputable press** (WSJ, Bloomberg, Reuters) — news and context only,
+4. **Index providers** (S&P Dow Jones Indices, Nasdaq, FTSE Russell) —
+   index membership, eligibility methodology and review dates. Membership
+   is verified on the provider's constituent list, never from Wikipedia.
+5. **Reputable press** (WSJ, Bloomberg, Reuters) — news and context only,
    never the source of a financial number.
 
 Peers: same StockAnalysis pages (statistics + ratios at minimum), each peer
@@ -87,7 +90,8 @@ its own row. No peer medians from three companies; show the range.
 ## Snapshot
 Ticker/exchange, sector/industry, market cap, enterprise value, net cash or
 net debt, 52-week range and distance from the high, shares outstanding,
-short interest (% of float), average volume, next earnings date.
+short interest (% of float), average volume, next earnings date, index
+membership (e.g. "S&P MidCap 400 member; not in S&P 500 or Nasdaq-100").
 Recommendation (Buy / Hold / Sell, conviction), one-sentence thesis,
 #1 risk, critical factor to watch. Bull/base/bear scenario values from the
 final section.
@@ -179,6 +183,38 @@ analysts. Implied expectations: what growth/margin path the current price
 already assumes. Verdict: undervalued / fairly valued / overvalued, with
 the premium or discount to peers justified by growth, margin or moat —
 or stated as unjustified.
+
+**Index status and passive flows.** Inclusion in a major index forces
+passive funds to buy regardless of price, so this is a real catalyst for
+fast-growing companies — and removal is the mirror-image risk. Expand this
+only if the company is a member, near inclusion, or at risk of removal;
+if it is far from every relevant index, one sentence is enough.
+- Table of the indices relevant to the company's size and listing: S&P 500,
+  Nasdaq-100 (Nasdaq-listed non-financials only), S&P MidCap 400 /
+  SmallCap 600, Russell 1000/2000. For each: member yes/no, what is
+  missing for inclusion, next review or reconstitution date.
+- S&P 500 eligibility checklist, measured against the provider's current
+  methodology (verify the market-cap threshold at runtime — it is reviewed
+  quarterly and must not be hard-coded): total market cap vs threshold,
+  float-adjusted market cap at least half the threshold, free float at
+  least 10%, positive GAAP net income in the latest quarter and over the
+  latest four quarters combined, at least 12 months since IPO, liquidity,
+  US domicile.
+- Nasdaq-100 has no minimum market cap: selection is by market-cap ranking
+  among eligible Nasdaq-listed non-financial companies at the December
+  reconstitution. State the approximate cut-off (market cap around the
+  100th company) and the company's distance from it.
+- Estimated passive demand if added: approximate index weight (float-
+  adjusted market cap ÷ index total) × assets tracking the index, expressed
+  in currency and in days of average trading volume. Label it a rough
+  estimate and give a range, never a point figure.
+- Classify in one phrase: Member / Eligible candidate / Near (within
+  ~20% of the size threshold or one criterion missing) / Far / At risk of
+  removal.
+- Caveats, stated plainly: meeting S&P 500 criteria does not guarantee
+  inclusion — the index committee decides. Distinguish announcement date
+  from effective date, and note that part of the price effect often occurs
+  on announcement and can partly reverse after the effective date.
 
 ## 12. Recommendation and scenarios
 Buy / Hold / Sell with conviction. Bull / base / bear scenarios without
