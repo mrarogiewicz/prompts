@@ -104,6 +104,17 @@ does not disclose a split, say so explicitly. Flag any segment or country
 above ~50% of revenue as a concentration risk. Customer concentration
 where disclosed.
 
+**Subscriptions and memberships.** Always check whether the company runs a paid
+subscription or membership programme (e.g. a Prime/Uber One/DashPass-style plan).
+If one exists and is material, explain briefly what it is and what it offers
+(2–3 sentences, no more), give its base price in the company's home market, and
+report: paying members (latest disclosed, with date), member growth, penetration
+of the customer base, share of revenue/Gross Bookings driven by members, and any
+disclosed difference in spend or retention vs non-members. Assess what it does
+to switching costs and cross-selling. If no such programme exists or it is
+immaterial, say so in one sentence. Never estimate member counts the company
+does not disclose.
+
 ## 2. Background and milestones
 Headquarters, founded, CEO, employees (only if it matters to the thesis).
 Investment-relevant milestones only, dated and cited, max 5–7: IPO/SPAC,
@@ -122,6 +133,16 @@ Market structure. Peer group of 3–5 listed competitors with selection
 rationale. Each peer's key advantages over [COMPANY]. Moat assessment:
 source of advantage, and whether it is widening, stable or narrowing,
 justified against the named competitors.
+
+**Adjacent business-model comparable.** In addition to the 3–5 direct
+competitors, include exactly one listed company from outside the industry that
+shares the same economic model and metrics — e.g. an asset-light marketplace,
+subscription platform or aggregator with comparable take rate, FCF margin,
+capital intensity or ROIC. State explicitly which metrics make it comparable
+and where the model differs. Show it in the §11 valuation table in its own
+clearly labelled row ("adjacent comparable — not a direct competitor") and
+exclude it from any peer range or median. Its purpose is to show how the
+market values this business model at maturity, not to benchmark market share.
 
 ## 5. Risks
 The specific threats that could break the thesis — competitive, regulatory,
