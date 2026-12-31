@@ -23,6 +23,12 @@ than a complete-looking table.
 4. **Verify before delivering.** Re-read the report and check every number
    against the saved data. Check that scenarios show their maths and that
    the recommendation follows from the evidence presented.
+5. **Completeness check before delivering (mandatory).** Go through this
+   prompt section by section and verify that every required section, table,
+   row and column is actually present and displayed in the report, in both
+   the mobile and the desktop version. Fill in anything missing before
+   delivering; if something cannot be filled in, say so honestly in the
+   report with the reason. Do not deliver until this check passes.
 
 ## Sources — hierarchy
 
@@ -133,6 +139,13 @@ Market structure. Peer group of 3–5 listed competitors with selection
 rationale. Each peer's key advantages over [COMPANY]. Moat assessment:
 source of advantage, and whether it is widening, stable or narrowing,
 justified against the named competitors.
+
+**Peer comparison table (mandatory rows).** One comparison table covering
+[COMPANY] and every peer, with exactly these rows in this order: Mkt cap,
+TTM revenue, Operating margin, TTM net income, P/E trailing normalized,
+Forward P/E, EV/FCF, FCF yield. Every row is shown for [COMPANY] and for
+each peer; no row may be dropped. Where normalization is not reliable,
+write `n/a` with a one-line reason instead of an invented number.
 
 **Adjacent business-model comparable.** In addition to the 3–5 direct
 competitors, include exactly one listed company from outside the industry that
