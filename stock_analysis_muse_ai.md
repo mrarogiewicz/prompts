@@ -142,8 +142,8 @@ justified against the named competitors.
 
 **Peer comparison table (mandatory rows).** One comparison table covering
 [COMPANY] and every peer, with exactly these rows in this order: Mkt cap,
-TTM revenue, Operating margin, TTM net income, P/E trailing normalized,
-Forward P/E, EV/FCF, FCF yield. Every row is shown for [COMPANY] and for
+TTM revenue, Operating margin, TTM net income, P/E trailing,
+P/E trailing normalized, Forward P/E, EV/FCF, FCF yield. Every row is shown for [COMPANY] and for
 each peer; no row may be dropped. Where normalization is not reliable,
 write `n/a` with a one-line reason instead of an invented number.
 
