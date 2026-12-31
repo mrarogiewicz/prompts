@@ -172,8 +172,17 @@ or selling over 12 months, open-market transactions only.
 
 ## 7. KPIs (only if the company reports them consistently)
 1–3 non-financial KPIs management actually emphasizes, why each indicates
-business health, trend over 3 fiscal years + TTM or latest quarter. Note
-definition changes. Omit the section if no consistent KPI exists.
+business health. Note definition changes. Omit the section if no consistent
+KPI exists.
+
+**KPI table (mandatory format).** One table, KPI metrics as rows and periods
+as columns: the last 3 fiscal years plus the full available current year —
+TTM, or year-to-date if TTM data is not available — clearly labelled with
+the period it covers. Do not show only the latest quarter in place of the
+full available year. YoY % changes are not required; omit them. For a
+point-in-time KPI that cannot be summed over a year (e.g. monthly active
+users), show the latest reported value in the current-year column and label
+it as such.
 
 ## 8. Financial performance
 Annual trend table, 5 fiscal years + TTM: revenue and YoY growth, gross
