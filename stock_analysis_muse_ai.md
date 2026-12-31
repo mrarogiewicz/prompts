@@ -29,6 +29,12 @@ than a complete-looking table.
    the mobile and the desktop version. Fill in anything missing before
    delivering; if something cannot be filled in, say so honestly in the
    report with the reason. Do not deliver until this check passes.
+6. **Report page format (mandatory).** When building the report page,
+   always fetch and apply `report_format_muse_ai.md` from this repository
+   (mrarogiewicz/prompts) alongside this prompt. Before delivering, run
+   both checks: the content completeness check above against this prompt,
+   and the formatting check against `report_format_muse_ai.md`. Do not
+   deliver until both pass.
 
 ## Sources — hierarchy
 
